@@ -1,0 +1,123 @@
+/*
+ * Biohazard Fans — stylesheet utama (Tailwind CSS v4)
+ * Palet: hitam & putih untuk kesan kelam, merah darah untuk ciri khas Resident Evil.
+ * Jalankan `npm run build` untuk menghasilkan docs/assets/css/style.css
+ */
+@import 'tailwindcss' source(none);
+
+/* File yang dipindai Tailwind untuk mencari nama class */
+@source '../templates';
+@source '../data';
+@source '../js';
+
+@theme {
+  --color-blood: #c1121f;
+  --color-blood-dark: #7a0b13;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Oswald', 'Arial Narrow', ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blood);
+    outline-offset: 3px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+    border: 2px solid #000;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-blood);
+  }
+}
+
+@layer components {
+  /* Label kecil merah di atas judul: "— BERKAS 01" */
+  .eyebrow {
+    @apply flex items-center gap-3 font-display text-xs font-medium uppercase tracking-[0.35em] text-blood;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-8 bg-blood;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 border border-blood bg-blood px-6 py-3 font-display text-sm uppercase tracking-[0.2em] text-white transition hover:border-white hover:bg-white hover:text-black;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 border border-white/25 px-6 py-3 font-display text-sm uppercase tracking-[0.2em] text-white transition hover:border-blood hover:text-blood;
+  }
+
+  .chip {
+    @apply inline-flex items-center border border-white/15 bg-black/40 px-3 py-1.5 text-xs uppercase tracking-[0.15em] text-neutral-300 backdrop-blur transition hover:border-blood hover:text-white;
+  }
+
+  .filter-btn {
+    @apply inline-flex items-center gap-2 border border-white/15 px-4 py-2 font-display text-xs uppercase tracking-[0.2em] text-neutral-300 transition hover:border-white/40 hover:text-white;
+  }
+  .filter-btn[aria-pressed='true'] {
+    @apply border-blood bg-blood text-white;
+  }
+  .filter-btn[aria-pressed='true'] span {
+    @apply text-white/70;
+  }
+
+  /* Paragraf artikel di latar gelap */
+  .prose-dark {
+    @apply space-y-5 text-base leading-[1.85] text-neutral-300;
+  }
+  .prose-dark strong {
+    @apply font-semibold text-white;
+  }
+  .prose-dark em {
+    @apply text-neutral-100;
+  }
+
+  /* Tekstur bintik halus ala film lama */
+  .grain {
+    pointer-events: none;
+    opacity: 0.07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Animasi muncul saat di-scroll (diaktifkan oleh main.js) */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+  .js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+[data-to-top].is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+[data-filter-grid] [hidden] {
+  display: none;
+}

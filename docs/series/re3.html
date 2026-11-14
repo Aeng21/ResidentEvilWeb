@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resident Evil 3 (RE 3) — Biohazard Fans</title>
+  <meta name="description" content="Resident Evil 3 (1999): Jill Valentine berusaha kabur dari Raccoon City sebelum kota dihapus dari peta, sementara Nemesis memburunya tanpa ampun. Lengkap dengan mini game, DLC, dan mode tambahan.">
+  <meta name="author" content="Ahmad Musthafa Kamal">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://aeng21.github.io/Resident-Evil-Web/series/re3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Biohazard Fans">
+  <meta property="og:title" content="Resident Evil 3 (RE 3) — Biohazard Fans">
+  <meta property="og:description" content="Resident Evil 3 (1999): Jill Valentine berusaha kabur dari Raccoon City sebelum kota dihapus dari peta, sementara Nemesis memburunya tanpa ampun. Lengkap dengan mini game, DLC, dan mode tambahan.">
+  <meta property="og:url" content="https://aeng21.github.io/Resident-Evil-Web/series/re3.html">
+  <meta property="og:image" content="https://aeng21.github.io/Resident-Evil-Web/assets/img/og-image.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="min-h-screen bg-black font-sans text-neutral-300 antialiased selection:bg-blood selection:text-white">
+  <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-blood focus:px-4 focus:py-2 focus:text-white">Lewati ke konten</a>
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-black/85 backdrop-blur-md">
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
+      <a href="../index.html" class="group flex items-center gap-3">
+        <img src="../assets/img/brand/umbrella-icon.webp" alt="" width="32" height="32" class="size-8 transition duration-700 group-hover:rotate-[180deg]">
+        <span class="font-display text-lg font-semibold uppercase tracking-[0.2em] text-white">Biohazard<span class="text-blood">Fans</span></span>
+      </a>
+      <nav class="hidden items-center gap-7 md:flex" aria-label="Navigasi utama">
+        <a href="../index.html"  class="relative px-1 py-2 font-display text-sm uppercase tracking-[0.18em] transition text-neutral-400 hover:text-white">Beranda</a>
+        <a href="../series.html" aria-current="page" class="relative px-1 py-2 font-display text-sm uppercase tracking-[0.18em] transition text-white after:absolute after:inset-x-0 after:-bottom-px after:h-0.5 after:bg-blood">Seri Utama</a>
+        <a href="../spin-off.html"  class="relative px-1 py-2 font-display text-sm uppercase tracking-[0.18em] transition text-neutral-400 hover:text-white">Spin-Off</a>
+        <a href="../tentang.html"  class="relative px-1 py-2 font-display text-sm uppercase tracking-[0.18em] transition text-neutral-400 hover:text-white">Tentang Kami</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button type="button" data-music aria-pressed="false" aria-label="Putar musik latar" title="Musik latar" class="grid size-10 place-items-center border border-white/10 text-neutral-400 transition hover:border-blood hover:text-white aria-pressed:border-blood aria-pressed:text-blood">
+          <svg data-music-off class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+          <svg data-music-on class="hidden size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        </button>
+        <button type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-mobile" aria-label="Buka menu" class="grid size-10 place-items-center border border-white/10 text-white md:hidden">
+          <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path data-menu-icon d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="menu-mobile" class="hidden border-t border-white/10 bg-black px-4 pb-6 md:hidden" aria-label="Navigasi seluler">
+      <a href="../index.html"  class="flex items-center justify-between border-b border-white/10 py-4 font-display text-lg uppercase tracking-widest text-white">Beranda<span aria-hidden="true" class="text-neutral-600">→</span></a>
+      <a href="../series.html" aria-current="page" class="flex items-center justify-between border-b border-white/10 py-4 font-display text-lg uppercase tracking-widest text-blood">Seri Utama<span aria-hidden="true" class="text-neutral-600">→</span></a>
+      <a href="../spin-off.html"  class="flex items-center justify-between border-b border-white/10 py-4 font-display text-lg uppercase tracking-widest text-white">Spin-Off<span aria-hidden="true" class="text-neutral-600">→</span></a>
+      <a href="../tentang.html"  class="flex items-center justify-between border-b border-white/10 py-4 font-display text-lg uppercase tracking-widest text-white">Tentang Kami<span aria-hidden="true" class="text-neutral-600">→</span></a>
+    </nav>
+  </header>
+  <main id="konten">
+
+    <!-- HERO -->
+    <section class="relative isolate flex min-h-[70svh] items-end overflow-hidden border-b border-white/10">
+      <img src="../assets/img/bg/re3.webp" alt="" class="absolute inset-0 -z-20 size-full object-cover opacity-35" fetchpriority="high">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/80 to-black/55"></div>
+      <div class="grain absolute inset-0 -z-10"></div>
+      <span aria-hidden="true" class="pointer-events-none absolute -right-6 bottom-0 -z-10 font-display text-[16rem] font-bold leading-[0.75] text-white/[0.06] sm:text-[24rem]">3</span>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 w-full pb-14 pt-24">
+        <nav aria-label="Breadcrumb" class="text-xs uppercase tracking-[0.2em] text-neutral-500">
+          <a href="../index.html" class="hover:text-white">Beranda</a> <span class="mx-2 text-neutral-700">/</span>
+          <a href="../series.html" class="hover:text-white">Seri Utama</a> <span class="mx-2 text-neutral-700">/</span>
+          <span class="text-neutral-300">RE 3</span>
+        </nav>
+        <p class="eyebrow mt-8">Biohazard 3: Last Escape · 1999</p>
+        <h1 class="mt-4 max-w-4xl font-display text-5xl font-bold uppercase leading-[0.95] tracking-wide text-white sm:text-7xl">Resident Evil 3</h1>
+        <p class="mt-5 max-w-2xl text-lg italic text-neutral-300">“S.T.A.R.S…”</p>
+        <div class="mt-8 flex flex-wrap gap-2">
+          <span class="chip">Nemesis — pemburu cerdas</span><span class="chip">Live Selection</span><span class="chip">Kehancuran Raccoon City</span><span class="chip">Debut mode The Mercenaries</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 grid gap-14 py-16 lg:grid-cols-[1fr_22rem] lg:gap-16">
+      <!-- KONTEN -->
+      <div class="min-w-0 space-y-20">
+        <section id="cerita" class="scroll-mt-24" data-reveal>
+          <p class="eyebrow">Berkas cerita</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase tracking-wide text-white">Sinopsis</h2>
+          <div class="prose-dark mt-6"><p>Kisahnya dimulai sehari sebelum dan berakhir sesudah kejadian Resident Evil 2. Jill Valentine, yang mengundurkan diri dari S.T.A.R.S., memutuskan kabur dari Raccoon City yang telah lumpuh oleh wabah.</p>
+<p>Umbrella melepaskan Nemesis — Tyrant generasi baru yang cerdas, mampu memakai senjata seperti peluncur roket, dan diprogram khusus untuk memburu anggota S.T.A.R.S. yang tersisa. Jill bergabung dengan Carlos Oliveira dari pasukan bayaran U.B.C.S. untuk mencari jalan keluar.</p>
+<p>Pemerintah Amerika Serikat akhirnya memutuskan untuk menghancurkan Raccoon City dengan rudal demi menghentikan penyebaran virus. Jill dan Carlos berpacu dengan waktu untuk melarikan diri sebelum kota itu lenyap.</p></div>
+        </section>
+
+        <section id="gameplay" class="scroll-mt-24" data-reveal>
+          <p class="eyebrow">Mekanik</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase tracking-wide text-white">Gameplay</h2>
+          <div class="prose-dark mt-6"><p>Versi asli memperkenalkan tombol menghindar (dodge), sistem Live Selection — pilihan cepat di momen genting yang mengubah alur — serta pembuatan amunisi dari bubuk mesiu.</p>
+<p>Remake 2020 menghadirkan Raccoon City dengan visual modern, dodge yang sempurna (perfect dodge), dan Nemesis yang muncul dalam momen-momen sinematik.</p></div>
+        </section>
+
+        <section id="ekstra" class="scroll-mt-24">
+          <div data-reveal>
+            <p class="eyebrow">Konten tambahan</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase tracking-wide text-white">Mini game, DLC &amp; mode</h2>
+            <p class="mt-4 text-neutral-400">4 konten di luar cerita utama Resident Evil 3.</p>
+          </div>
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <article class="flex flex-col border border-white/10 bg-neutral-950 p-6 transition hover:border-white/30 border-l-2 border-l-blood" data-reveal>
+              <div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center border px-2 py-0.5 font-display text-[11px] uppercase tracking-[0.18em] bg-blood text-white border-blood">Mini Game</span></div>
+              <h3 class="mt-4 font-display text-xl uppercase tracking-wide text-white">The Mercenaries – Operation: Mad Jackal</h3>
+              <p class="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Asli (1999)</p>
+              <p class="mt-4 text-sm leading-relaxed text-neutral-400">Debut mode Mercenaries! Pilih Carlos, Mikhail, atau Nicholai dan capai titik tujuan sebelum waktu habis. Uang hasil membunuh musuh bisa dipakai membeli senjata untuk cerita utama.</p>
+            </article>
+            <article class="flex flex-col border border-white/10 bg-neutral-950 p-6 transition hover:border-white/30 " data-reveal>
+              <div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center border px-2 py-0.5 font-display text-[11px] uppercase tracking-[0.18em] border-white/40 text-white">Mode</span></div>
+              <h3 class="mt-4 font-display text-xl uppercase tracking-wide text-white">Epilog Karakter</h3>
+              <p class="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Asli (1999)</p>
+              <p class="mt-4 text-sm leading-relaxed text-neutral-400">Setiap kali menamatkan game, satu berkas epilog terbuka yang menceritakan nasib para tokoh setelah tragedi Raccoon City.</p>
+            </article>
+            <article class="flex flex-col border border-white/10 bg-neutral-950 p-6 transition hover:border-white/30 " data-reveal>
+              <div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center border px-2 py-0.5 font-display text-[11px] uppercase tracking-[0.18em] border-white/20 bg-white/10 text-white">Multiplayer</span></div>
+              <h3 class="mt-4 font-display text-xl uppercase tracking-wide text-white">Resident Evil Resistance</h3>
+              <p class="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Remake (2020)</p>
+              <p class="mt-4 text-sm leading-relaxed text-neutral-400">Mode online asimetris 4 lawan 1: empat penyintas berusaha kabur, sementara satu pemain menjadi Mastermind yang memasang jebakan, zombie, bahkan mengendalikan Tyrant.</p>
+            </article>
+            <article class="flex flex-col border border-white/10 bg-neutral-950 p-6 transition hover:border-white/30 " data-reveal>
+              <div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center border px-2 py-0.5 font-display text-[11px] uppercase tracking-[0.18em] border-white/40 text-white">Mode</span></div>
+              <h3 class="mt-4 font-display text-xl uppercase tracking-wide text-white">Nightmare &amp; Inferno</h3>
+              <p class="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Remake (2020)</p>
+              <p class="mt-4 text-sm leading-relaxed text-neutral-400">Tingkat kesulitan tertinggi dengan musuh lebih kuat, susunan item berbeda, dan Nemesis yang jauh lebih agresif.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="karakter" class="scroll-mt-24" data-reveal>
+          <p class="eyebrow">Daftar personel</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase tracking-wide text-white">Karakter penting</h2>
+          <ul class="mt-8 grid gap-px overflow-hidden border border-white/10 bg-white/10 sm:grid-cols-2">
+            <li class="bg-black p-5 sm:last:odd:col-span-2">
+              <p class="font-display text-lg uppercase tracking-wide text-white">Jill Valentine</p>
+              <p class="mt-1 text-sm text-neutral-400">Mantan anggota S.T.A.R.S.</p>
+            </li>
+            <li class="bg-black p-5 sm:last:odd:col-span-2">
+              <p class="font-display text-lg uppercase tracking-wide text-white">Carlos Oliveira</p>
+              <p class="mt-1 text-sm text-neutral-400">Tentara bayaran U.B.C.S.</p>
+            </li>
+            <li class="bg-black p-5 sm:last:odd:col-span-2">
+              <p class="font-display text-lg uppercase tracking-wide text-white">Mikhail Victor</p>
+              <p class="mt-1 text-sm text-neutral-400">Komandan pleton U.B.C.S.</p>
+            </li>
+            <li class="bg-black p-5 sm:last:odd:col-span-2">
+              <p class="font-display text-lg uppercase tracking-wide text-white">Nicholai Ginovaef</p>
+              <p class="mt-1 text-sm text-neutral-400">Pengkhianat U.B.C.S.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section id="trailer" class="scroll-mt-24" data-reveal>
+          <p class="eyebrow">Rekaman</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold uppercase tracking-wide text-white">Trailer</h2>
+          <div class="mt-8"><div class="relative aspect-video overflow-hidden border border-white/10 bg-neutral-900" data-youtube="BBky2uCGqtM" data-title="Resident Evil 3">
+      <img src="https://i.ytimg.com/vi/BBky2uCGqtM/hqdefault.jpg" alt="Trailer Resident Evil 3" loading="lazy" class="size-full object-cover opacity-70">
+      <button type="button" class="group absolute inset-0 grid place-items-center" aria-label="Putar trailer Resident Evil 3">
+        <span class="grid size-20 place-items-center rounded-full bg-blood/90 text-white shadow-2xl shadow-blood/40 transition group-hover:scale-110 group-hover:bg-blood">
+          <svg class="ml-1 size-8" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+      </button>
+      <noscript><a class="absolute inset-0 grid place-items-center bg-black/60 text-white underline" href="https://www.youtube.com/watch?v=BBky2uCGqtM">Tonton di YouTube</a></noscript>
+    </div></div>
+        </section>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="lg:sticky lg:top-24 lg:self-start">
+        <img src="../assets/img/cover/re3.webp" alt="Resident Evil 3" width="1280" height="720" loading="lazy" class="aspect-video w-full border border-white/10 object-cover">
+        <h2 class="mt-8 font-display text-xs uppercase tracking-[0.3em] text-blood">Data berkas</h2>
+        <div class="mt-4">
+          <dl class="divide-y divide-white/10 border-y border-white/10 text-sm">
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Latar waktu</dt>
+        <dd class="text-neutral-200">September – Oktober 1998</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Lokasi</dt>
+        <dd class="text-neutral-200">Raccoon City yang sekarat</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Sutradara</dt>
+        <dd class="text-neutral-200">Kazuhiro Aoyama (remake: Kiyohiko Sakata)</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Protagonis</dt>
+        <dd class="text-neutral-200">Jill Valentine, Carlos Oliveira</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Antagonis</dt>
+        <dd class="text-neutral-200">Nemesis, Nicholai Ginovaef</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Bos terakhir</dt>
+        <dd class="text-neutral-200">Nemesis (bentuk akhir)</dd>
+      </div>
+      <div class="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
+        <dt class="font-display text-xs uppercase tracking-[0.2em] text-neutral-500">Ancaman</dt>
+        <dd class="text-neutral-200">T-Virus</dd>
+      </div>
+    </dl>
+        </div>
+        <h2 class="mt-10 font-display text-xs uppercase tracking-[0.3em] text-blood">Rilis</h2>
+        <ul class="mt-4 space-y-3">
+          <li class="border border-white/10 p-4 text-sm">
+            <p class="font-display uppercase tracking-wide text-white">Rilis asli (Nemesis) <span class="text-neutral-500">· September 1999</span></p>
+            <p class="mt-1 text-neutral-400">PlayStation (kemudian Dreamcast, GameCube, PC)</p>
+          </li>
+          <li class="border border-white/10 p-4 text-sm">
+            <p class="font-display uppercase tracking-wide text-white">Remake <span class="text-neutral-500">· 3 April 2020</span></p>
+            <p class="mt-1 text-neutral-400">PS4, Xbox One, PC (PS5 &amp; Xbox Series 2022)</p>
+          </li>
+        </ul>
+        <nav class="mt-10 hidden border-t border-white/10 pt-6 lg:block" aria-label="Isi halaman">
+          <p class="font-display text-xs uppercase tracking-[0.3em] text-neutral-500">Di halaman ini</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="#cerita" class="text-neutral-400 hover:text-white">Sinopsis</a></li>
+            <li><a href="#gameplay" class="text-neutral-400 hover:text-white">Gameplay</a></li>
+            <li><a href="#ekstra" class="text-neutral-400 hover:text-white">Mini game, DLC &amp; mode</a></li>
+            <li><a href="#karakter" class="text-neutral-400 hover:text-white">Karakter</a></li>
+            <li><a href="#trailer" class="text-neutral-400 hover:text-white">Trailer</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </div>
+
+    <!-- NAVIGASI ANTAR SERI -->
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6" aria-label="Seri lain">
+      <div class="grid gap-px overflow-hidden border border-white/10 bg-white/10 sm:grid-cols-2">
+        <a href="re2.html" class="group bg-black p-6 transition hover:bg-neutral-950">
+          <p class="text-xs uppercase tracking-[0.25em] text-neutral-500">← Sebelumnya</p>
+          <p class="mt-2 font-display text-xl uppercase tracking-wide text-white group-hover:text-blood">Resident Evil 2</p>
+        </a>
+        <a href="re4.html" class="group bg-black p-6 text-right transition hover:bg-neutral-950">
+          <p class="text-xs uppercase tracking-[0.25em] text-neutral-500">Berikutnya →</p>
+          <p class="mt-2 font-display text-xl uppercase tracking-wide text-white group-hover:text-blood">Resident Evil 4</p>
+        </a>
+      </div>
+    </nav>
+  
+  </main>
+  <footer class="mt-24 border-t border-white/10 bg-neutral-950">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div>
+        <a href="../index.html" class="inline-flex items-center gap-3">
+          <img src="../assets/img/brand/umbrella-icon.webp" alt="" width="28" height="28" class="size-7" loading="lazy">
+          <span class="font-display text-base font-semibold uppercase tracking-[0.2em] text-white">Biohazard<span class="text-blood">Fans</span></span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm leading-relaxed text-neutral-500">Arsip penggemar Resident Evil berbahasa Indonesia. Dibuat oleh penggemar, untuk penggemar.</p>
+      </div>
+      <div>
+        <h2 class="font-display text-xs uppercase tracking-[0.3em] text-blood">Jelajahi</h2>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="../index.html" class="text-neutral-400 transition hover:text-white">Beranda</a></li>
+          <li><a href="../series.html" class="text-neutral-400 transition hover:text-white">Seri Utama</a></li>
+          <li><a href="../spin-off.html" class="text-neutral-400 transition hover:text-white">Spin-Off</a></li>
+          <li><a href="../tentang.html" class="text-neutral-400 transition hover:text-white">Tentang Kami</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="font-display text-xs uppercase tracking-[0.3em] text-blood">Kredit</h2>
+        <p class="mt-4 text-sm leading-relaxed text-neutral-400">Author: <span class="text-white">Ahmad Musthafa Kamal</span><br>Maskot: <span class="text-white">Ayam Jocrong</span></p>
+        <p class="mt-3 text-sm"><a href="https://github.com/Aeng21/Resident-Evil-Web" class="text-neutral-400 underline decoration-white/20 underline-offset-4 transition hover:text-white hover:decoration-blood" rel="noopener">Kode sumber di GitHub</a></p>
+      </div>
+    </div>
+    <div class="border-t border-white/5">
+      <p class="mx-auto max-w-7xl px-4 py-6 text-xs leading-relaxed text-neutral-600 sm:px-6">
+        Situs penggemar non-komersial dan tidak berafiliasi dengan CAPCOM. Resident Evil, Biohazard, serta seluruh nama, logo, dan gambar terkait adalah milik CAPCOM CO., LTD. dan pemiliknya masing-masing. © <span data-year>2026</span> Ahmad Musthafa Kamal.
+      </p>
+    </div>
+  </footer>
+  <button type="button" data-to-top aria-label="Kembali ke atas" class="fixed bottom-5 right-5 z-40 grid size-11 translate-y-4 place-items-center border border-white/15 bg-black/80 text-white opacity-0 backdrop-blur transition hover:border-blood hover:bg-blood pointer-events-none">
+    <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <audio id="bgm" src="../assets/audio/backsound.mp3" preload="none" loop></audio>
+  <script src="../assets/js/main.js" defer></script>
+  
+</body>
+</html>

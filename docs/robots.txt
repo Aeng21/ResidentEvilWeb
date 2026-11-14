@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aeng21.github.io/Resident-Evil-Web/sitemap.xml
