@@ -1,4 +1,26 @@
+# Dependensi (dibuat ulang dengan: npm install)
 node_modules/
+
+# Rahasia / konfigurasi lokal
+.env
+.env.*
+
+# Log
+*.log
+npm-debug.log*
+
+# Sampah sistem operasi
 .DS_Store
 Thumbs.db
-*.log
+desktop.ini
+
+# Pengaturan editor pribadi
+.vscode/
+.idea/
+
+# Cache / file sementara
+.cache/
+*.tmp
+*.bak
+
+# CATATAN: folder docs/ JANGAN di-ignore, itu hasil build yang dipublikasikan GitHub Pages
